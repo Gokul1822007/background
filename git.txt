@@ -1,0 +1,49 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title> BACKGROUND IMAGES</title>
+<style>
+header{
+background-image: url("C:/Users/gok16/OneDrive/Desktop/SEE_WDT/prgm5/img1.jpg.jpg");
+background-size:100px;
+padding:200px;
+background-repeat:repeat;
+}
+
+section{
+background-image: url("img2.jpg");
+background-size:100px;
+padding:500px;
+background-repeat:repeat;
+}
+
+footer{
+background-image: url("C:Users/gok16/OneDrive/Desktop/SEE_WDT/prgm5/img3.jpg.jpg");
+padding:100px;
+background-size:200px;
+background-repeat: repeat;
+
+}
+
+body{
+background-image: url("img4.jpg");
+background-size:cover;
+padding:100px;
+background-repeat:repeat;
+text-align:center;
+background-attachment:scroll;
+
+
+}
+
+
+</style>
+
+
+</head>
+<body>
+<header>Welcome</header>
+<section>HI</section>
+<footer>Hello</footer>
+</body>
+</html>
